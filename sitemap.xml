@@ -2,18 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://takming-dormitory.github.io/pwa/manifest.json</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://takming-dormitory.github.io/tags/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -22,7 +13,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/timeline/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -31,79 +22,16 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://takming-dormitory.github.io/picture/113/1/index.html</loc>
+    <loc>https://takming-dormitory.github.io/pwa/manifest.json</loc>
     
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/2/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/3/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/4/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/5/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/6/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/7/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/113/8/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -112,7 +40,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/114/1/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -121,7 +49,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/114/2/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -130,7 +58,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/114/3/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -139,7 +67,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/114/4/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -148,7 +76,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/114/5/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -157,7 +85,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/1/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -166,7 +94,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/2/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -175,7 +103,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/3/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -184,7 +112,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/4/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -193,7 +121,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/5/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -202,115 +130,34 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/115/6/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://takming-dormitory.github.io/picture/111/1/index.html</loc>
+    <loc>https://takming-dormitory.github.io/picture/115/7/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/111/2/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://takming-dormitory.github.io/picture/111/3/index.html</loc>
+    <loc>https://takming-dormitory.github.io/picture/115/8/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/111/4/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://takming-dormitory.github.io/picture/111/5/index.html</loc>
+    <loc>https://takming-dormitory.github.io/picture/115/9/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/111/6/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/111/7/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/112/1/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/112/2/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/112/3/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/112/4/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/picture/112/5/index.html</loc>
-    
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -319,7 +166,187 @@
   <url>
     <loc>https://takming-dormitory.github.io/picture/110/9/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/1/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/2/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/3/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/4/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/5/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/6/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/111/7/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/112/1/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/112/2/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/112/3/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/112/4/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/112/5/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/1/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/2/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/3/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/4/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/5/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/6/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/7/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/picture/113/8/index.html</loc>
+    
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -328,7 +355,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/issue/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -337,7 +364,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/about/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -346,7 +373,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/categories/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -355,7 +382,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/convention/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -364,7 +391,7 @@
   <url>
     <loc>https://takming-dormitory.github.io/download/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -373,7 +400,25 @@
   <url>
     <loc>https://takming-dormitory.github.io/events/index.html</loc>
     
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/post/boy/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://takming-dormitory.github.io/post/girl/</loc>
+    
+    <lastmod>2026-12-25</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -614,27 +659,9 @@
   </url>
   
   <url>
-    <loc>https://takming-dormitory.github.io/post/girl/</loc>
-    
-    <lastmod>2023-04-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://takming-dormitory.github.io/post/111-2%E9%A7%90%E5%AE%BF%E5%A4%9C%E8%AB%87/</loc>
     
     <lastmod>2023-03-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://takming-dormitory.github.io/post/boy/</loc>
-    
-    <lastmod>2023-03-29</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -787,7 +814,7 @@
 
   <url>
     <loc>https://takming-dormitory.github.io/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -797,42 +824,42 @@
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E5%AE%BF%E8%88%8D%E5%85%AC%E5%91%8A/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E5%AE%BF%E8%88%8D%E6%B4%BB%E5%8B%95/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E7%94%9F%E8%BC%94%E7%B5%84%E6%B4%BB%E5%8B%95/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E6%B8%AC%E8%A9%A6%E6%B4%BB%E5%8B%95/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E5%AD%B8%E6%A0%A1%E6%B4%BB%E5%8B%95/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://takming-dormitory.github.io/categories/%E7%AE%A1%E7%90%86%E5%93%A1%E5%85%AC%E5%91%8A/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
